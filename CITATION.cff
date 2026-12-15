@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software using the repository account and the release version."
+type: software
+title: "Byte-Range CDN Configuration Certification"
+authors:
+  - name: "Deepan777"
+    website: "https://github.com/Deepan777"
+version: "1.0.0"
+repository-code: "https://github.com/Deepan777/byte-range-cdn-certification"

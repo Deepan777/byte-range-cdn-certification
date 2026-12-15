@@ -1,0 +1,86 @@
+{
+  "seattle1": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/sea1c01_20250414_20250421_1.0000.csv",
+    "size": 38111259088,
+    "start": 7622251817,
+    "stop": 7630640424,
+    "sha256": "56b2d0179202c164b2239f01a7d26a53cbe7cd3faa8b1cbd81739ea1ed48a4d6"
+  },
+  "seattle2": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/sea1c01_20250414_20250421_1.0000.csv",
+    "size": 38111259088,
+    "start": 19055629544,
+    "stop": 19064018151,
+    "sha256": "b136be46847cf88bc9f7316e145d18b19cbb0dd2c67e5ef1a81aff03ac37476b"
+  },
+  "seattle3": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/sea1c01_20250414_20250421_1.0000.csv",
+    "size": 38111259088,
+    "start": 30489007270,
+    "stop": 30497395877,
+    "sha256": "e20ae565544113e7dd5ae56f4d7423635b1d3690b47f2d3a4f908dc5070bebe4"
+  },
+  "nha1": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rnha0c01_20230315_20230322_0.8000.csv",
+    "size": 16842373731,
+    "start": 3368474746,
+    "stop": 3376863353,
+    "sha256": "fbb5bf8012c9607d576700a117c56d26908194c023fbc3127da42559137e7280"
+  },
+  "nha2": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rnha0c01_20230315_20230322_0.8000.csv",
+    "size": 16842373731,
+    "start": 8421186865,
+    "stop": 8429575472,
+    "sha256": "9730043015f4c4b2756c01b822e4cb8837d042b620946cbfe5012a68d1f43d95"
+  },
+  "nha3": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rnha0c01_20230315_20230322_0.8000.csv",
+    "size": 16842373731,
+    "start": 13473898984,
+    "stop": 13482287591,
+    "sha256": "e6003ae73fe1b4088cc28272d2712ece37452ca29a269613b3faea6300ac443a"
+  },
+  "prn1": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rprn0c01_20230315_20230322_0.2000.csv",
+    "size": 15370742189,
+    "start": 3074148437,
+    "stop": 3082537044,
+    "sha256": "7a149fab8f021e9c20f283dccea8b2290d7e11df3c2c77be5538b3b97b4200b3"
+  },
+  "prn2": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rprn0c01_20230315_20230322_0.2000.csv",
+    "size": 15370742189,
+    "start": 7685371094,
+    "stop": 7693759701,
+    "sha256": "e046d088ced64d60e234125a8000e5839502cc243d9737aeca23c90ec056cacc"
+  },
+  "prn3": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/rprn0c01_20230315_20230322_0.2000.csv",
+    "size": 15370742189,
+    "start": 12296593751,
+    "stop": 12304982358,
+    "sha256": "5559c6be296564fa32c08f7d34daf4abbac23e7f6ecf1f8c1cbe5b5d1c656e7e"
+  },
+  "eag1": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/reag0c01_20230315_20230322_0.2000.csv",
+    "size": 7659801374,
+    "start": 1531960274,
+    "stop": 1540348881,
+    "sha256": "b04903c933c1e5aedd6ba8e1b516efca4f67eca18c454d6d0c8034ef1c00003e"
+  },
+  "eag2": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/reag0c01_20230315_20230322_0.2000.csv",
+    "size": 7659801374,
+    "start": 3829900687,
+    "stop": 3838289294,
+    "sha256": "8a17472612ec6d8915ab4b5637ba76f49b065d045b27f05122e9e29e080c6e68"
+  },
+  "eag3": {
+    "url": "https://cachelib-workload-sharing.s3.amazonaws.com/pub/cdn/reag0c01_20230315_20230322_0.2000.csv",
+    "size": 7659801374,
+    "start": 6127841099,
+    "stop": 6136229706,
+    "sha256": "df712c544d2b3e36a35ecd05a640c2ae6f0581a8d5fa96830f56f9909b71ee3c"
+  }
+}
