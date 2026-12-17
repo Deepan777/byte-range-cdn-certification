@@ -49,6 +49,10 @@ The native stage measures the subsequent workload. The separate reference proxy 
 - [tests](tests) contains synthetic regression tests. [plotting](plotting) renders local CSV summaries as SVG.
 - [Workflow](docs/reproducibility.md) describes commands and outputs. [Configuration](docs/experimental_configuration.md) maps parameters, units and methods to source files.
 
+## Additional checks
+
+See [charge intervals and concurrent range requests](extensions/README.md) for exact subset verification, HTTP/2 and cache locking on Windows.
+
 ## Citation and permissions
 
 Use [CITATION.cff](CITATION.cff) and identify the version and exact commit used. All rights reserved. See [RIGHTS.md](RIGHTS.md) for terms and third-party attribution.

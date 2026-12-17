@@ -44,3 +44,11 @@ __pycache__/
 *secret*
 *token*
 *rsa*
+
+!/extensions/
+/extensions/*
+!/extensions/check.py
+!/extensions/intervals.py
+!/extensions/protocol.cjs
+!/extensions/README.md
+!/extensions/summarize_checks.py
